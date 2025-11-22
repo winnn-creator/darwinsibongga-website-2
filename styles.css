@@ -55,5 +55,8 @@ margin-top: 40px;
 }
 .underline-4 {
     text-decoration: underline;
-    color:#4a90e2
+    color:#4a90e
+}
+.about {
+    font-size: 20px;
 }
